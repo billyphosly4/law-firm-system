@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LexFlow — Download</title>
+    <meta name="description" content="Download LexFlow for Windows, macOS, and Linux." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark">LF</div>
+          <div>
+            <div class="brand-name">LexFlow</div>
+            <div class="brand-tag">Practice OS</div>
+          </div>
+        </div>
+        <nav class="header-nav">
+          <a class="ghost-link" href="#about">About</a>
+          <a class="ghost-link" href="#downloads">Downloads</a>
+          <a class="ghost-link" href="#setup">Setup</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <p class="eyebrow">Legal practice management</p>
+        <h1>Every matter.<br />Every minute.<br /><span class="accent">Accounted for.</span></h1>
+        <p class="lead">
+          LexFlow is a secure desktop workspace for small law firms — matters, clients, time,
+          documents, and billing in one place. Download the app for your platform.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#downloads">Download the app</a>
+          <p class="hero-note">Connects to your firm’s LexFlow workspace over the internet.</p>
+        </div>
+      </section>
+
+      <section class="container" id="downloads">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Downloads</p>
+            <h2>Get LexFlow for desktop</h2>
+          </div>
+          <p class="section-sub">Choose your operating system. Installers are hosted on GitHub Releases.</p>
+        </div>
+
+        <div class="notice" id="config-notice">
+          <strong>Setup needed:</strong> set <code>RELEASE_BASE_URL</code> in <code>website/app.js</code>
+          to your GitHub Releases download URL (e.g. <code>https://github.com/ORG/REPO/releases/latest/download</code>).
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <h3>Windows</h3>
+                <p class="meta">Windows 10/11 · x64</p>
+              </div>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5l8-1v8H3zM13 4l8-1v9h-8zM3 13h8v8l-8-1zM13 13h8v8l-8-1z"/></svg>
+              </div>
+            </div>
+            <p class="file">LexFlow-0.1.0-win-x64.exe</p>
+            <p class="desc">NSIS installer. Unsigned builds may trigger Windows SmartScreen.</p>
+            <a class="btn-download" data-file="LexFlow-0.1.0-win-x64.exe" href="#">Download for Windows</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <h3>Linux</h3>
+                <p class="meta">Linux · x64 · AppImage</p>
+              </div>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c2 2 3 4 3 7 0 2-1 3-1 5 0 3 2 4 2 6H8c0-2 2-3 2-6 0-2-1-3-1-5 0-3 1-5 3-7z"/><path d="M9 20h6"/></svg>
+              </div>
+            </div>
+            <p class="file">LexFlow-0.1.0-linux-x86_64.AppImage</p>
+            <p class="desc">No install needed. Make executable and run.</p>
+            <a class="btn-download" data-file="LexFlow-0.1.0-linux-x86_64.AppImage" href="#">Download AppImage</a>
+            <a class="sub-link" data-file="LexFlow-0.1.0-linux-amd64.deb" href="#">Also available as .deb</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <h3>macOS</h3>
+                <p class="meta">macOS · Apple Silicon / Intel</p>
+              </div>
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20c-4 0-7-3-7-7 0-3 2-6 5-7 1 0 2 1 2 1s1-1 2-1c3 1 5 4 5 7 0 4-3 7-7 7z"/><path d="M12 6V3"/></svg>
+              </div>
+            </div>
+            <p class="file">LexFlow-0.1.0-mac.dmg</p>
+            <p class="desc">DMG installer. Unsigned builds may require right-click → Open.</p>
+            <a class="btn-download" data-file="LexFlow-0.1.0-mac.dmg" href="#">Download for macOS</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="container about" id="about">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">About LexFlow</p>
+            <h2>Built for how small firms actually work</h2>
+          </div>
+          <p class="section-sub">A private desktop workspace for managing legal work, not generic project software.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>What it is</h3>
+            <p>LexFlow is a cross-platform legal practice management desktop app for small law firms. It brings your day-to-day practice into one secure workspace: clients, matters, time capture, documents, billing, tasks, and calendar.</p>
+          </div>
+          <div class="about-card">
+            <h3>How it works</h3>
+            <p>The desktop app runs natively on your computer and connects securely to your firm’s LexFlow workspace over the internet. Firm data is stored in your workspace (Supabase backend) with role-based access, so the right people see the right information.</p>
+          </div>
+          <div class="about-card">
+            <h3>Who it’s for</h3>
+            <p>Law firms that need a clear record of matters and billable work without heavyweight enterprise software. Each firm has its own members, permissions, and data isolation.</p>
+          </div>
+        </div>
+        <div class="feature-list">
+          <span class="pill">Matter management</span>
+          <span class="pill">Client directory</span>
+          <span class="pill">Time tracking</span>
+          <span class="pill">Documents</span>
+          <span class="pill">Billing & invoices</span>
+          <span class="pill">Tasks & calendar</span>
+          <span class="pill">Role-based access</span>
+        </div>
+      </section>
+
+      <section class="container setup" id="setup">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Setup</p>
+            <h2>Install on your operating system</h2>
+          </div>
+          <p class="section-sub">Follow the steps for your platform after downloading.</p>
+        </div>
+
+        <div class="setup-grid">
+          <article class="setup-card">
+            <h3>Windows</h3>
+            <ol>
+              <li>Download <code>LexFlow-0.1.0-win-x64.exe</code>.</li>
+              <li>Double-click the installer and follow the setup wizard.</li>
+              <li>If Windows SmartScreen appears (unsigned build), click <strong>More info</strong> → <strong>Run anyway</strong>.</li>
+              <li>Open <strong>LexFlow</strong> from the Start Menu and sign in.</li>
+            </ol>
+          </article>
+
+          <article class="setup-card">
+            <h3>Linux (AppImage)</h3>
+            <ol>
+              <li>Download <code>LexFlow-0.1.0-linux-x86_64.AppImage</code>.</li>
+              <li>Make it executable:</li>
+            </ol>
+            <pre><code>chmod +x LexFlow-0.1.0-linux-x86_64.AppImage
+./LexFlow-0.1.0-linux-x86_64.AppImage</code></pre>
+            <p class="small">No installation required. You can move the file anywhere (e.g. <code>~/Applications</code>).</p>
+          </article>
+
+          <article class="setup-card">
+            <h3>Linux (Debian/Ubuntu .deb)</h3>
+            <ol>
+              <li>Download <code>LexFlow-0.1.0-linux-amd64.deb</code>.</li>
+              <li>Install it from Terminal (recommended):</li>
+            </ol>
+            <pre><code>sudo apt install ./LexFlow-0.1.0-linux-amd64.deb</code></pre>
+            <p class="small">Or right-click the file → <em>Open With</em> → <em>Software Install</em>. Then launch LexFlow from your applications menu.</p>
+          </article>
+
+          <article class="setup-card">
+            <h3>macOS</h3>
+            <ol>
+              <li>Download <code>LexFlow-0.1.0-mac.dmg</code>.</li>
+              <li>Open the DMG and drag <strong>LexFlow</strong> to <strong>Applications</strong>.</li>
+              <li>If macOS blocks the app (unsigned build), right-click the app → <strong>Open</strong> → confirm.</li>
+              <li>Launch LexFlow and sign in.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="container steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <div>
+            <h4>Download & install</h4>
+            <p>Get the installer for your OS and install LexFlow like any desktop app.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div>
+            <h4>Sign in</h4>
+            <p>Use the credentials provided by your firm administrator.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div>
+            <h4>Work securely</h4>
+            <p>Your firm data syncs through your LexFlow workspace with role-based access.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 LexFlow. All rights reserved.</p>
+        <p class="muted">Desktop app downloads.</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
