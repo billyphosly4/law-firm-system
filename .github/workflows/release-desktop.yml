@@ -16,8 +16,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-latest
-            platform_flag: --mac
           - os: windows-latest
             platform_flag: --win
           - os: ubuntu-latest
