@@ -1,0 +1,24 @@
+node_modules/
+dist/
+release/
+out/
+*.tsbuildinfo
+*.log
+
+# Local environment — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Supabase CLI / local stack
+supabase/.temp/
+supabase/.branches/
+.branches/
+.supabase/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

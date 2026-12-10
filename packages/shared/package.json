@@ -1,0 +1,19 @@
+{
+  "name": "@lexflow/shared",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./csp": {
+      "types": "./csp.d.mts",
+      "default": "./csp.mjs"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

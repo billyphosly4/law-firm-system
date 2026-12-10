@@ -1,0 +1,70 @@
+appId: com.lexflow.desktop
+productName: LexFlow
+executableName: lexflow
+artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+copyright: Copyright © 2026 LexFlow
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - "!dist/**/*.map"
+  - package.json
+
+# The renderer is built separately by apps/web (Vite, base: './') and copied
+# next to the app so file:// asset resolution works inside the packaged app.
+extraResources:
+  - from: ../web/dist
+    to: web
+
+asar: true
+compression: normal
+npmRebuild: false
+
+mac:
+  category: public.app-category.business
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+    - target: zip
+      arch: [arm64, x64]
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  # Set up notarization (APPLE_ID / APPLE_APP_SPECIFIC_PASSWORD / TEAM_ID)
+  # before shipping. Auto-update also requires a valid code signature.
+  notarize: false
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  # Code signing is required for trusted installs and update verification.
+  # Configure CSC_LINK / CSC_KEY_PASSWORD in CI.
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+    - target: deb
+      arch: [x64]
+  category: Office
+  maintainer: LexFlow <support@lexflow.example.com>
+
+# Update feed. electron-updater reads the generated app-update.yml at runtime.
+# GitHub provider makes installed apps check GitHub Releases for updates.
+# Upload the installers AND the latest*.yml / *.blockmap metadata files to
+# each release. Bump the version before publishing a new release.
+publish:
+  provider: github
+  owner: billyphosly4
+  repo: law-firm-system

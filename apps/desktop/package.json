@@ -1,0 +1,35 @@
+{
+  "name": "@lexflow/desktop",
+  "productName": "LexFlow",
+  "desktopName": "lexflow.desktop",
+  "version": "0.1.2",
+  "private": true,
+  "description": "LexFlow hardened Electron shell (main + preload).",
+  "author": "LexFlow",
+  "homepage": "https://lexflow.example.com",
+  "license": "UNLICENSED",
+  "main": "dist/main.cjs",
+  "scripts": {
+    "dev": "wait-on http://localhost:5173 && concurrently -k -n tsup,electron -c yellow,green \"tsup --watch\" \"electronmon .\"",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "package": "electron-builder --publish never",
+    "package:mac": "electron-builder --mac --publish never",
+    "package:win": "electron-builder --win --publish never",
+    "package:linux": "electron-builder --linux --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "@lexflow/shared": "*",
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
+    "electron": "45.7.0",
+    "electron-builder": "^26.18.0",
+    "electronmon": "^2.0.4",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "wait-on": "^9.5.1"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "lexflow",
+  "version": "0.1.2",
+  "private": true,
+  "description": "LexFlow — cross-platform legal practice management (Electron + React + Supabase).",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n web,desktop -c cyan,magenta \"npm:dev:web\" \"npm:dev:desktop\"",
+    "dev:web": "npm run dev --workspace @lexflow/web",
+    "dev:desktop": "npm run dev --workspace @lexflow/desktop",
+    "build": "npm run typecheck && npm run build --workspace @lexflow/web && npm run build --workspace @lexflow/desktop",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "package": "npm run build && npm run package --workspace @lexflow/desktop",
+    "package:mac": "npm run build && npm run package:mac --workspace @lexflow/desktop",
+    "package:win": "npm run build && npm run package:win --workspace @lexflow/desktop",
+    "package:linux": "npm run build && npm run package:linux --workspace @lexflow/desktop",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:reset": "supabase db reset",
+    "supabase:test": "supabase test db",
+    "supabase:types": "supabase gen types typescript --local --schema public > packages/shared/src/database.types.ts"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "concurrently": "^10.1.0",
+    "pg": "^8.23.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.7"
+  }
+}
