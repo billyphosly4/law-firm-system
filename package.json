@@ -1,6 +1,6 @@
 {
   "name": "lexflow",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": true,
   "description": "LexFlow — cross-platform legal practice management (Electron + React + Supabase).",
   "workspaces": [
