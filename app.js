@@ -3,7 +3,7 @@
  * For GitHub Releases, use:
  *   https://github.com/<ORG>/<REPO>/releases/latest/download
  */
-const RELEASE_BASE_URL = '';
+const RELEASE_BASE_URL = 'https://github.com/billyphosly4/law-firm-system/releases/latest/download';
 
 function fileUrl(file) {
   if (!RELEASE_BASE_URL) return '#';
